@@ -1,0 +1,59 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+h1{
+    background-color: cadetblue;
+    color: rgb(27, 27, 67);
+    border-radius: 40px;
+    text-align: center;
+    border: 2px solid red;
+    margin: 10px;
+}
+h1 span {
+    background-color: yellow;
+    color: black; 
+}
+
+.bar1 {
+    margin: 10px;
+}
+
+.bar1 span {
+    color: rgb(253, 15, 15);
+    font-size: bold;
+}
+
+.bar2 {
+    color: green;
+    margin: 10px;
+}
+
+ul{
+    margin: 10px;
+}
+
+.bar3 {
+    background-color: yellow;
+    text-align: center;
+    color: green;
+    margin: 10px;
+}
+
+table th span{
+    background-color: green;
+}
+
+table td span{
+    background-color: blue;
+}
+
+table th{
+    background-color: red;
+}
+
+table td{
+    background-color: black;
+    color: white;
+}
